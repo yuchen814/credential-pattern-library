@@ -1,0 +1,72 @@
+# ===== 依赖（安装生成，非源码） =====
+node_modules/
+.pnp/
+.pnp.js
+.yarn/
+
+# ===== 构建 & 编译产物 =====
+dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+.svelte-kit/
+.vercel/
+.turbo/
+*.tsbuildinfo
+
+# ===== 自动生成的锁文件 =====
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ===== source map（编译生成） =====
+*.map
+
+# ===== 图片（二进制） =====
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.ico
+*.webp
+*.avif
+
+# ===== 字体（二进制） =====
+*.woff
+*.woff2
+*.ttf
+*.eot
+*.otf
+
+# ===== 音视频（二进制） =====
+*.mp3
+*.mp4
+*.webm
+*.ogg
+*.wav
+
+# ===== 压缩包 & 其他二进制 =====
+*.zip
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.pdf
+
+# ===== 缓存 =====
+.cache/
+.eslintcache
+.stylelintcache
+.parcel-cache/
+
+# ===== 编辑器 & 系统文件 =====
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
